@@ -10,8 +10,8 @@ from langgraph.prebuilt import create_react_agent
 # REMOTE SERVER & SSH CONFIGURATION
 # ------------------------------------------------------------------
 REMOTE_USER = "root"
-REMOTE_HOST = "172.0.0.1"  # Replace with target IP/hostname
-REMOTE_PASSWORD = ""          # Prompted securely at startup
+REMOTE_HOST = "172.0.2.1"
+REMOTE_PASSWORD = ""      
 
 def run_remote_cmd(command: list[str], timeout: int = 15) -> tuple[int, str, str]:
     """Helper to run a command on the remote host over SSH using Paramiko with password auth."""
